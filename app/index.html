@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — The Alvarez Family Budget</title>
+<meta name="description" content="Hearth is the Alvarez family's household budget: every dollar planned, every bill tracked, every goal growing.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#x1F525;</span>
+      <span class="brand-name">Hearth</span>
+      <span class="brand-sub">Alvarez family budget</span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+    <div class="header-month">
+      <span class="month-label">November 2026</span>
+      <span class="month-safe" id="header-safe"></span>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearth</strong> — a household budget kept at the kitchen table. All figures are the Alvarez family's own November 2026 plan; everything on this site works offline and your data never leaves this browser.</p>
+    <p class="footer-links">
+      <a href="#/">Dashboard</a> &middot;
+      <a href="#/transactions">Transactions</a> &middot;
+      <a href="#/budgets">Budgets</a> &middot;
+      <a href="#/bills">Bills</a> &middot;
+      <a href="#/goals">Goals</a> &middot;
+      <a href="#/reports">Reports</a>
+    </p>
+    <p><button class="link-button" id="reset-demo" type="button">Reset demo data</button></p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
